@@ -18,6 +18,8 @@ const navItems = [
   { title: "Overview", url: "/", icon: LayoutDashboard },
   { title: "Projects", url: "/projects", icon: FolderKanban },
   { title: "Team", url: "/team", icon: Users },
+  { title: "Analytics", url: "/analytics", icon: Users },
+
 ];
 
 export function AppSidebar() {
